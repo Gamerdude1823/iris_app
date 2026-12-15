@@ -13,7 +13,7 @@ st.set_page_config(
 
 w = WorkspaceClient()
 
-st.title("🌸 Iris Species Explorer")
+st.title("🌸 Welcome to Iris Species Explorer")
 st.write(
     "Explore Iris flowers by changing their measurements "
     "and seeing what our machine learning model predicts."
